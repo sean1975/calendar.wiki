@@ -4,4 +4,4 @@ This web application is used to analyze and visualize the repetitive events on G
 
 The web application URL is https://sean-calendar.appspot.com/analytics
 
-[[https://github.com/sean1975/repository/calendar/master/img/analytics.png|alt=octocat]]
+[[https://github.com/sean1975/calendar/blob/master/img/Analytics.png|alt=screenshot]]
